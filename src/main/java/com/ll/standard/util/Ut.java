@@ -2,18 +2,18 @@ package com.ll.standard.util;
 
 public class Ut {
     public static class str {
-        public static String lcfirst(String str) {
+        public static String Upfirst(String str) {
             if (str == null || str.isEmpty()) {
                 return str;
             }
 
             char firstChar = str.charAt(0);
 
-            if (Character.isLowerCase(firstChar)) {
+            if (Character.isUpperCase(firstChar)) {
                 return str;
             }
 
-            return Character.toLowerCase(firstChar) + str.substring(1);
+            return Character.toUpperCase(firstChar) + str.substring(1);
         }
     }
 }
